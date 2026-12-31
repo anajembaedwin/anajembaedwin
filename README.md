@@ -1,4 +1,4 @@
-<a href="https://anajembaedwin.github.io"><picture><source media="(max-width: 600px)" srcset="images/hero-phone.svg"><source media="(prefers-color-scheme: light)" srcset="images/hero-light.svg"><img src="images/hero.svg" alt="Edwin Anajemba, Full-Stack Software Engineer. AI, Data and DevOps." width="100%"></picture></a>
+<a href="https://anajembaedwin.github.io"><picture><source media="(max-width: 600px)" srcset="images/banner-phone.svg"><source media="(prefers-color-scheme: light)" srcset="images/banner-light.svg"><img src="images/banner.svg" alt="Edwin Anajemba, Full-Stack Software Engineer. AI, Data and DevOps." width="100%"></picture></a>
 
 <a href="https://anajembaedwin.github.io/#contact"><picture><source media="(prefers-color-scheme: light)" srcset="images/btn-hire-light.svg"><img src="images/btn-hire.svg" alt="Hire me" height="42"></picture></a>
 <a href="https://anajembaedwin.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="images/btn-portfolio-light.svg"><img src="images/btn-portfolio.svg" alt="See my site" height="42"></picture></a>
